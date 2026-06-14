@@ -1,0 +1,8 @@
+# 忽略包含敏感密钥的配置文件
+src/config.py
+
+# 顺便加上常见的 Python 缓存文件（良好习惯）
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
